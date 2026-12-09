@@ -1,0 +1,7 @@
+```bash
+git branch -vv
+
+* bug-fix-revert 76a24ef [origin/bug-fix-revert] Revert "Fixed typo in README footer"
+  bug-fix-typo   a93f400 [origin/bug-fix-typo] Fixed typo in README footer
+  main           a93f400 [origin/main: ahead 1] Fixed typo in README footer
+```
